@@ -1,6 +1,6 @@
 # 新版个人网站源码
 
-访问：https://portfolio.fuluoyide.top/ （同站地址 https://zzq-personal-site.vercel.app/）。
+访问：https://portfolio.ziatopos.com/ （同站地址 https://zzq-personal-site.vercel.app/）。
 
 本独立仓库 `zzq-personal-site` 保存新版网站的完整静态源码和素材，主分支为 `main`。
 
