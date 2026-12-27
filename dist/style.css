@@ -49,3 +49,6 @@
 
 /* Four Zi products share a compact two-column index. */
 @media(min-width:761px){.zi-family-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.zi-family-grid article:nth-child(odd){border-left:0}.zi-family-grid article:nth-child(n+3){border-top:1px solid #d6d0c4}}
+
+@media(min-width:761px){.zi-family-grid article:last-child{grid-column:1/-1;min-height:0}.zi-family-grid article:last-child p{max-width:48em}}
+@media(min-width:1160px){.zi-family .zi-family-grid{grid-template-columns:repeat(6,minmax(0,1fr))}.zi-family .zi-family-grid article{grid-column:span 2;border:0;border-left:1px solid #d6d0c4}.zi-family .zi-family-grid article:nth-child(n+4){grid-column:span 3;border-top:1px solid #d6d0c4}.zi-family .zi-family-grid article:is(:first-child,:nth-child(4)){border-left:none}}
