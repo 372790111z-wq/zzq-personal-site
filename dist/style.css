@@ -52,3 +52,6 @@
 
 @media(min-width:761px){.zi-family-grid article:last-child{grid-column:1/-1;min-height:0}.zi-family-grid article:last-child p{max-width:48em}}
 @media(min-width:1160px){.zi-family .zi-family-grid{grid-template-columns:repeat(6,minmax(0,1fr))}.zi-family .zi-family-grid article{grid-column:span 2;border:0;border-left:1px solid #d6d0c4}.zi-family .zi-family-grid article:nth-child(n+4){grid-column:span 3;border-top:1px solid #d6d0c4}.zi-family .zi-family-grid article:is(:first-child,:nth-child(4)){border-left:none}}
+/* Keep product links clear of the floating presenter on smaller screens. */
+@media(max-width:1000px){.zi-family-grid article>a,.zi-family-head>a{align-self:flex-end;padding-top:10px;padding-bottom:10px}}
+@media(max-width:360px){.zi-family-grid article,.zi-family-head{padding-inline:16px}.zi-family-head>a{font-size:13px}}
